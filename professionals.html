@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Professionals - JSRHub</title>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="w3-content" style="max-width:1600px">
+
+<!-- Top Navigation -->
+<div class="top-navbar w3-padding">
+  <div class="w3-bar w3-content" style="max-width: 1200px;">
+    <!-- Logo -->
+    <a href="index.html" class="w3-bar-item w3-button w3-hover-none w3-text-indigo" style="font-size: 1.5rem; font-weight: 800; text-decoration: none;">
+      <i class="fa fa-connectdevelop w3-margin-right"></i>JSR<span class="w3-text-blue">Hub</span>
+    </a>
+    
+    <!-- Right-sided links -->
+    <div class="w3-right w3-hide-small w3-hide-medium" style="margin-top: 6px;">
+      <a href="professionals.html" class="w3-bar-item w3-button nav-link w3-text-blue">Browse Pros</a>
+      <a href="index.html#howitworks" class="w3-bar-item w3-button nav-link">How it Works</a>
+      <a href="index.html#register" class="w3-bar-item w3-button nav-link">Join as a Pro</a>
+      <a href="dashboard.html" class="w3-bar-item w3-button btn-outline w3-margin-left w3-padding-small">Business Login</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-large" onclick="toggleMobileMenu()">&#9776;</a>
+  </div>
+</div>
+
+<!-- Mobile Menu Drawer -->
+<div id="mobileMenu" class="w3-bar-block w3-white w3-hide w3-hide-large w3-card-4" style="position:fixed; top:60px; width:100%; z-index:999;">
+  <a href="professionals.html" class="w3-bar-item w3-button w3-padding-16 nav-link w3-text-blue">Browse Pros</a>
+  <a href="index.html#howitworks" class="w3-bar-item w3-button w3-padding-16 nav-link">How it Works</a>
+  <a href="index.html#register" class="w3-bar-item w3-button w3-padding-16 nav-link">Join as a Pro</a>
+  <a href="dashboard.html" class="w3-bar-item w3-button w3-padding-16 w3-text-blue">Business Login</a>
+</div>
+
+<!-- Page Content Area -->
+<div style="padding-top: 100px; min-height: 80vh; background-color: #f8fafc;">
+  
+  <div class="w3-content w3-container" style="max-width: 1200px;">
+    <!-- Header -->
+    <div class="w3-padding-32 w3-center">
+        <h1 style="font-weight: 800; font-size: 2.5rem;">Find the Right Professional</h1>
+        <p class="w3-text-grey w3-large">Search by category and request a quote instantly.</p>
+    </div>
+    
+    <!-- Filter Section -->
+    <div class="w3-row-padding w3-margin-bottom w3-center">
+        <div class="w3-col l4 m6 s12" style="float:none; display:inline-block;">
+            <select id="categoryFilter" class="w3-select modern-input" onchange="filterProfessionals()">
+                <option value="all">All Categories</option>
+                <option value="plumbing">Plumbing</option>
+                <option value="electrical">Electrical</option>
+                <option value="tutoring">Tutoring</option>
+                <option value="it_support">IT Support</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Professionals List -->
+    <div class="w3-row-padding w3-margin-top" id="professionalsList">
+        
+        <!-- Pro 1 -->
+        <div class="w3-third w3-margin-bottom pro-card plumbing">
+            <div class="premium-card">
+                <img src="https://images.unsplash.com/photo-1540569014015-19a7be504e3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Plumber" style="width:100%; height: 200px; object-fit: cover;">
+                <div class="w3-container w3-padding-24">
+                    <h3 style="font-weight: 700; margin-top:0;">Rahul Plumbing Works</h3>
+                    <p class="premium-badge w3-small" style="display:inline-block;"><i class="fa fa-wrench w3-margin-right"></i>Plumbing</p>
+                    <p class="w3-small w3-margin-top">
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star-half-o checked-star"></i>
+                        <span class="w3-text-grey">(4.8 / 120 Reviews)</span>
+                    </p>
+                    <p class="w3-text-grey">15+ years of experience in fixing leaks, pipe installations, and full bathroom fittings in Sakchi and Bistupur area.</p>
+                    <button class="btn-primary w3-block w3-padding-16" onclick="openQuoteModal('Rahul Plumbing Works')">Request a Quote</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pro 2 -->
+        <div class="w3-third w3-margin-bottom pro-card electrical">
+            <div class="premium-card">
+                <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Electrician" style="width:100%; height: 200px; object-fit: cover;">
+                <div class="w3-container w3-padding-24">
+                    <h3 style="font-weight: 700; margin-top:0;">Spark Electricals</h3>
+                    <p class="premium-badge w3-small" style="display:inline-block;"><i class="fa fa-bolt w3-margin-right"></i>Electrical</p>
+                    <p class="w3-small w3-margin-top">
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <span class="w3-text-grey">(5.0 / 85 Reviews)</span>
+                    </p>
+                    <p class="w3-text-grey">Certified electricians for wiring, appliance repair, and short-circuit fixes. 24/7 emergency service available.</p>
+                    <button class="btn-primary w3-block w3-padding-16" onclick="openQuoteModal('Spark Electricals')">Request a Quote</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pro 3 -->
+        <div class="w3-third w3-margin-bottom pro-card it_support">
+            <div class="premium-card">
+                <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="IT Support" style="width:100%; height: 200px; object-fit: cover;">
+                <div class="w3-container w3-padding-24">
+                    <h3 style="font-weight: 700; margin-top:0;">TechFix Solutions</h3>
+                    <p class="premium-badge w3-small" style="display:inline-block;"><i class="fa fa-laptop w3-margin-right"></i>IT Support</p>
+                    <p class="w3-small w3-margin-top">
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star-o checked-star"></i>
+                        <span class="w3-text-grey">(4.2 / 40 Reviews)</span>
+                    </p>
+                    <p class="w3-text-grey">PC builds, laptop repairs, software installation, and network setup for small businesses and homes in Kadma.</p>
+                    <button class="btn-primary w3-block w3-padding-16" onclick="openQuoteModal('TechFix Solutions')">Request a Quote</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Pro 4 -->
+        <div class="w3-third w3-margin-bottom pro-card tutoring">
+            <div class="premium-card">
+                <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tutoring" style="width:100%; height: 200px; object-fit: cover;">
+                <div class="w3-container w3-padding-24">
+                    <h3 style="font-weight: 700; margin-top:0;">Excellence Tutorials</h3>
+                    <p class="premium-badge w3-small" style="display:inline-block;"><i class="fa fa-book w3-margin-right"></i>Tutoring</p>
+                    <p class="w3-small w3-margin-top">
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <i class="fa fa-star checked-star"></i>
+                        <span class="w3-text-grey">(4.9 / 200 Reviews)</span>
+                    </p>
+                    <p class="w3-text-grey">Mathematics and Science coaching for classes 8th to 12th. Experienced faculty with a track record of toppers.</p>
+                    <button class="btn-primary w3-block w3-padding-16" onclick="openQuoteModal('Excellence Tutorials')">Request a Quote</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+  </div>
+
+</div>
+
+  <!-- Quote Modal -->
+  <div id="quoteModal" class="w3-modal" style="z-index: 2000;">
+    <div class="w3-modal-content w3-animate-top" style="max-width: 600px;">
+      <header class="w3-container w3-padding-16" style="background-color: #2563eb; color: white;"> 
+        <span onclick="closeQuoteModal()" class="w3-button w3-display-topright w3-large">&times;</span>
+        <h2 style="font-weight: 700; margin: 0;">Request Quote</h2>
+        <p class="w3-small w3-opacity" style="margin: 0;">Sending to: <span id="modalProName"></span></p>
+      </header>
+      <div class="w3-container w3-padding-24 w3-white">
+        <form id="quoteForm">
+          <div class="w3-section">
+            <label class="w3-text-grey w3-small" style="font-weight:600;">YOUR NAME</label>
+            <input class="w3-input modern-input" type="text" required>
+          </div>
+          <div class="w3-section">
+            <label class="w3-text-grey w3-small" style="font-weight:600;">EMAIL OR PHONE</label>
+            <input class="w3-input modern-input" type="text" required>
+          </div>
+          <div class="w3-section">
+            <label class="w3-text-grey w3-small" style="font-weight:600;">PROJECT DETAILS</label>
+            <textarea class="w3-input modern-input" rows="4" required placeholder="E.g., I have a leaking pipe in my kitchen sink..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary w3-block w3-padding-large w3-large w3-margin-top"><i class="fa fa-paper-plane w3-margin-right"></i>Send Request</button>
+          <div id="quoteStatus" class="w3-panel w3-hide w3-round w3-margin-top"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>

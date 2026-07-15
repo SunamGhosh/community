@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jamshedpur Community | Find Local Pros</title>
+    <meta name="description" content="Connect with trusted local businesses and services in Jamshedpur.">
+    <!-- W3.CSS framework -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="w3-content" style="max-width:1600px">
+
+<!-- Top Navigation -->
+<div class="top-navbar w3-padding">
+  <div class="w3-bar w3-content" style="max-width: 1200px;">
+    <!-- Logo -->
+    <a href="index.html" class="w3-bar-item w3-button w3-hover-none w3-text-indigo" style="font-size: 1.5rem; font-weight: 800; text-decoration: none;">
+      <i class="fa fa-connectdevelop w3-margin-right"></i>JSR<span class="w3-text-blue">Hub</span>
+    </a>
+    
+    <!-- Right-sided links -->
+    <div class="w3-right w3-hide-small w3-hide-medium" style="margin-top: 6px;">
+      <a href="professionals.html" class="w3-bar-item w3-button nav-link"><i class="fa fa-search w3-margin-right"></i>Browse Pros</a>
+      <a href="#howitworks" class="w3-bar-item w3-button nav-link">How it Works</a>
+      <a href="#register" class="w3-bar-item w3-button nav-link">Join as a Pro</a>
+      <a href="dashboard.html" class="w3-bar-item w3-button btn-outline w3-margin-left w3-padding-small">Business Login</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-large" onclick="toggleMobileMenu()">&#9776;</a>
+  </div>
+</div>
+
+<!-- Mobile Menu Drawer -->
+<div id="mobileMenu" class="w3-bar-block w3-white w3-hide w3-hide-large w3-card-4" style="position:fixed; top:60px; width:100%; z-index:999;">
+  <a href="professionals.html" class="w3-bar-item w3-button w3-padding-16 nav-link">Browse Pros</a>
+  <a href="#howitworks" class="w3-bar-item w3-button w3-padding-16 nav-link">How it Works</a>
+  <a href="#register" class="w3-bar-item w3-button w3-padding-16 nav-link">Join as a Pro</a>
+  <a href="dashboard.html" class="w3-bar-item w3-button w3-padding-16 w3-text-blue">Business Login</a>
+</div>
+
+<!-- Hero Section -->
+<div class="hero-section">
+  <div class="w3-content w3-container" style="max-width: 1200px; width: 100%;">
+    <div class="w3-row-padding w3-valign-wrapper" style="display:flex; flex-wrap:wrap; align-items:center;">
+      
+      <!-- Left Content -->
+      <div class="w3-half w3-padding-32 hero-text-content">
+        <span class="premium-badge w3-margin-bottom w3-animate-opacity" style="display:inline-block;">🚀 The #1 Local Service Platform in Jamshedpur</span>
+        <h1 class="hero-title w3-animate-left">Find trusted professionals for any project.</h1>
+        <p class="hero-subtitle w3-animate-left" style="animation-delay: 0.1s;">From plumbing and electrical work to IT support and tutoring, connect with highly-rated local businesses instantly.</p>
+        
+        <div class="w3-animate-bottom" style="animation-delay: 0.2s;">
+          <a href="professionals.html" class="btn-primary w3-padding-large w3-large w3-margin-right w3-margin-bottom">Hire a Pro Today</a>
+          <a href="#register" class="btn-outline w3-padding-large w3-large w3-margin-bottom">Join as a Business</a>
+        </div>
+        
+        <div class="w3-margin-top w3-animate-opacity" style="animation-delay: 0.4s;">
+          <p class="w3-text-grey w3-small"><i class="fa fa-star checked-star"></i> Trusted by 10,000+ residents in Steel City</p>
+        </div>
+      </div>
+      
+      <!-- Right Image -->
+      <div class="w3-half w3-padding-32 w3-hide-small hero-image-content">
+        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Home Services" class="hero-image">
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- How it Works Section -->
+<div class="w3-container w3-padding-64" id="howitworks" style="background-color: #ffffff;">
+  <div class="w3-content w3-center" style="max-width: 1000px;">
+    <span class="w3-text-blue" style="font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">Workflow</span>
+    <h2 style="font-weight: 800; font-size: 2.5rem; margin-top: 8px;">How It Works</h2>
+    <p class="w3-text-grey w3-large w3-margin-bottom">A seamless experience designed for both customers and professionals.</p>
+    
+    <div class="w3-bar w3-margin-top w3-margin-bottom w3-center" style="display:inline-block; background: #f8fafc; padding: 4px; border-radius: 12px; border: 1px solid #e2e8f0;">
+      <button class="w3-bar-item w3-button tablink tab-active w3-round" onclick="openTab(event, 'Customers')">I am a Customer</button>
+      <button class="w3-bar-item w3-button tablink w3-round" onclick="openTab(event, 'Businesses')">I am a Professional</button>
+    </div>
+
+    <!-- Customer Tab -->
+    <div id="Customers" class="w3-container tab-content w3-animate-opacity w3-padding-32">
+      <div class="w3-row-padding">
+        <div class="w3-third w3-center w3-padding-16">
+          <div class="icon-circle"><i class="fa fa-search w3-xxlarge"></i></div>
+          <h4 style="font-weight: 700;">1. Search & Filter</h4>
+          <p class="w3-text-grey">Browse our directory of verified local professionals by category.</p>
+        </div>
+        <div class="w3-third w3-center w3-padding-16">
+          <div class="icon-circle"><i class="fa fa-paper-plane w3-xxlarge"></i></div>
+          <h4 style="font-weight: 700;">2. Request a Quote</h4>
+          <p class="w3-text-grey">Compare profiles, read reviews, and send a direct quote request for free.</p>
+        </div>
+        <div class="w3-third w3-center w3-padding-16">
+          <div class="icon-circle"><i class="fa fa-check-square-o w3-xxlarge"></i></div>
+          <h4 style="font-weight: 700;">3. Hire & Review</h4>
+          <p class="w3-text-grey">Hire the best fit, get the job done, and leave a review to help others.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Business Tab -->
+    <div id="Businesses" class="w3-container tab-content w3-animate-opacity w3-padding-32" style="display:none">
+      <div class="w3-row-padding">
+        <div class="w3-third w3-center w3-padding-16">
+          <div class="icon-circle"><i class="fa fa-address-card-o w3-xxlarge"></i></div>
+          <h4 style="font-weight: 700;">1. Create a Profile</h4>
+          <p class="w3-text-grey">Register your business, add your services, and showcase your portfolio.</p>
+        </div>
+        <div class="w3-third w3-center w3-padding-16">
+          <div class="icon-circle"><i class="fa fa-bell-o w3-xxlarge"></i></div>
+          <h4 style="font-weight: 700;">2. Receive Leads</h4>
+          <p class="w3-text-grey">Get instant notifications when customers in your area need your services.</p>
+        </div>
+        <div class="w3-third w3-center w3-padding-16">
+          <div class="icon-circle"><i class="fa fa-line-chart w3-xxlarge"></i></div>
+          <h4 style="font-weight: 700;">3. Grow Your Business</h4>
+          <p class="w3-text-grey">Accept jobs through your dashboard, earn reviews, and build your reputation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Popular Categories -->
+<div class="w3-container w3-padding-64" style="background-color: #f8fafc;">
+  <div class="w3-content" style="max-width: 1200px;">
+    <div class="w3-center w3-margin-bottom">
+        <h2 style="font-weight: 800; font-size: 2.5rem;">Popular Services</h2>
+    </div>
+    <div class="w3-row-padding w3-margin-top">
+      <div class="w3-quarter w3-margin-bottom" onclick="window.location.href='professionals.html'">
+        <div class="premium-card w3-center w3-padding-32" style="cursor:pointer;">
+          <i class="fa fa-wrench w3-jumbo w3-text-blue w3-margin-bottom"></i>
+          <h4 style="font-weight: 700;">Plumbing</h4>
+          <p class="w3-text-grey w3-small">24 Pros Available</p>
+        </div>
+      </div>
+      <div class="w3-quarter w3-margin-bottom" onclick="window.location.href='professionals.html'">
+        <div class="premium-card w3-center w3-padding-32" style="cursor:pointer;">
+          <i class="fa fa-bolt w3-jumbo w3-text-blue w3-margin-bottom"></i>
+          <h4 style="font-weight: 700;">Electrical</h4>
+          <p class="w3-text-grey w3-small">18 Pros Available</p>
+        </div>
+      </div>
+      <div class="w3-quarter w3-margin-bottom" onclick="window.location.href='professionals.html'">
+        <div class="premium-card w3-center w3-padding-32" style="cursor:pointer;">
+          <i class="fa fa-laptop w3-jumbo w3-text-blue w3-margin-bottom"></i>
+          <h4 style="font-weight: 700;">IT Support</h4>
+          <p class="w3-text-grey w3-small">32 Pros Available</p>
+        </div>
+      </div>
+      <div class="w3-quarter w3-margin-bottom" onclick="window.location.href='professionals.html'">
+        <div class="premium-card w3-center w3-padding-32" style="cursor:pointer;">
+          <i class="fa fa-book w3-jumbo w3-text-blue w3-margin-bottom"></i>
+          <h4 style="font-weight: 700;">Tutoring</h4>
+          <p class="w3-text-grey w3-small">50+ Pros Available</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Register Section -->
+<div class="w3-container w3-padding-64" id="register" style="background-color: #ffffff;">
+  <div class="w3-content w3-row-padding" style="max-width: 1000px; display:flex; flex-wrap:wrap; align-items:center;">
+    
+    <div class="w3-half w3-padding-16">
+      <h2 style="font-weight: 800; font-size: 2.5rem;">Are you a Service Professional?</h2>
+      <p class="w3-large w3-text-grey">Join JSRHub to connect with locals actively looking for your services. List your business for free and only pay when you get hired.</p>
+      <ul class="w3-ul w3-border-0 w3-margin-bottom">
+        <li class="w3-padding-small w3-border-0"><i class="fa fa-check-circle w3-text-blue w3-margin-right w3-large"></i> Keep 100% of what you earn</li>
+        <li class="w3-padding-small w3-border-0"><i class="fa fa-check-circle w3-text-blue w3-margin-right w3-large"></i> Build your digital reputation</li>
+        <li class="w3-padding-small w3-border-0"><i class="fa fa-check-circle w3-text-blue w3-margin-right w3-large"></i> Easy to use dashboard</li>
+      </ul>
+    </div>
+
+    <div class="w3-half w3-padding-16">
+      <form id="registerForm" class="premium-card w3-padding-32 w3-container">
+        <h3 class="w3-center w3-margin-bottom" style="font-weight: 700;">Create Free Account</h3>
+        <div class="w3-section">
+          <label class="w3-text-grey w3-small" style="font-weight:600;">BUSINESS NAME</label>
+          <input class="w3-input modern-input" type="text" name="bname" required placeholder="e.g. Tata Steel Services">
+        </div>
+        <div class="w3-section">
+          <label class="w3-text-grey w3-small" style="font-weight:600;">CONTACT EMAIL</label>
+          <input class="w3-input modern-input" type="email" name="email" required placeholder="example@email.com">
+        </div>
+        <div class="w3-section">
+          <label class="w3-text-grey w3-small" style="font-weight:600;">SERVICE CATEGORY</label>
+          <select class="w3-select modern-input" name="category" required>
+            <option value="" disabled selected>Choose your category</option>
+            <option value="plumbing">Plumbing</option>
+            <option value="electrical">Electrical</option>
+            <option value="cleaning">Cleaning</option>
+            <option value="tutoring">Tutoring</option>
+            <option value="it_support">IT Support</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary w3-block w3-padding-large w3-margin-top w3-large">Submit Application</button>
+        <div id="formStatus" class="w3-panel w3-hide w3-round" style="margin-top: 16px;"></div>
+      </form>
+    </div>
+
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="w3-container w3-padding-32" style="background-color: #0f172a; color: #cbd5e1;">
+  <div class="w3-content w3-row-padding" style="max-width: 1200px;">
+    <div class="w3-third">
+      <h3 style="color: white; font-weight:800;">JSR<span class="w3-text-blue">Hub</span></h3>
+      <p class="w3-small">Your trusted platform connecting local businesses with residents in Jamshedpur, Jharkhand.</p>
+    </div>
+    <div class="w3-third">
+      <h4 style="color: white;">Platform</h4>
+      <ul class="w3-ul w3-border-0">
+        <li class="w3-padding-small w3-border-0">
+          <a href="professionals.html" class="w3-hover-text-white" style="text-decoration:none;">Browse Professionals</a>
+        </li>
+        <li class="w3-padding-small w3-border-0">
+          <a href="#howitworks" class="w3-hover-text-white" style="text-decoration:none;">How it Works</a>
+        </li>
+        <li class="w3-padding-small w3-border-0">
+          <a href="dashboard.html" class="w3-hover-text-white" style="text-decoration:none;">Business Portal Login</a>
+        </li>
+      </ul>
+    </div>
+    <div class="w3-third">
+      <h4 style="color: white;">Follow Us</h4>
+      <div class="w3-xlarge w3-padding-small">
+        <i class="fa fa-facebook-official w3-hover-text-white" style="cursor:pointer;"></i>
+        <i class="fa fa-instagram w3-hover-text-white" style="cursor:pointer; margin-left: 10px;"></i>
+        <i class="fa fa-twitter w3-hover-text-white" style="cursor:pointer; margin-left: 10px;"></i>
+      </div>
+    </div>
+  </div>
+  <div class="w3-center w3-padding-16 w3-small w3-margin-top" style="border-top: 1px solid #1e293b;">
+    &copy; 2026 Jamshedpur Community Hub. Prototype Demo.
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
